@@ -1,0 +1,8 @@
+{
+  "name": "Illustrated Classroom Rules Flyer Maker",
+  "description": "Customize rules, grade presets, footer credit & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
